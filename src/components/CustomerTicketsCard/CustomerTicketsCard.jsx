@@ -1,9 +1,9 @@
 import { Calendar } from "lucide-react";
 
-const CustomerTicketsCard = ({ item }) => {
+const CustomerTicketsCard = ({ item, onSelect }) => {
   return (
-    <div>
-      <div className=" shadow-md p-4 rounded-md border-1 border-gray-100  ">
+    <div onClick={() => onSelect(item)} className="cursor-pointer">
+      <div className=" shadow-md p-4 rounded-md border border-gray-100  ">
         <div className="flex flex-col my-2  sm:flex-row sm:justify-between sm:items-center space-y-4">
           <h2 className="text-xl text-[#001931] font-medium">{item.title}</h2>
           <span
@@ -19,7 +19,8 @@ const CustomerTicketsCard = ({ item }) => {
         <p className="text-base text-[#627382]">{item.description}</p>
         <div className="flex justify-between items-center mt-4">
           <div className="flex gap-4 justify-start items-center">
-            <h2 className="text-sm text-[#627382]">#12345</h2>
+            <h2 className="text-sm text-[#627382]">#{item.id}</h2>
+
             <span
               className={`text-sm ${item.priority === "High" ? "text-[#F83044]" : item.priority === "Medium" ? "text-[#FEBB0C]" : "text-[#02A53B]"}`}
             >
@@ -29,7 +30,7 @@ const CustomerTicketsCard = ({ item }) => {
           <div className="flex gap-4 justify-start items-center">
             <h2 className="text-sm text-[#627382]">{item.name}</h2>
             <span className="text-sm text-[#627382] flex items-center gap-2">
-              {" "}
+              <h2 className="text-sm text-[#627382] mr-2">{item.customer}</h2>{" "}
               <Calendar /> <span>{item.createdAt}</span>
             </span>
           </div>

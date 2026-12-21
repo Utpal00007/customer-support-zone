@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "title": "Login Issue",
-    "description": "Unable to log in to my account.",
+    "title": "Login Issues - Can't Access Account",
+    "description": "Customer is unable to log in to their account. They've tried resetting their password multiple times but still cannot access it.",
     "customer": "Rahim Ahmed",
     "priority": "High",
     "status": "Open",
@@ -10,8 +10,8 @@
   },
   {
     "id": 2,
-    "title": "Payment Failed",
-    "description": "My payment failed, but money was deducted.",
+    "title": "Payment Failed - Card Declined",
+    "description": "Customer attempted to pay using Visa ending 1234 but the payment keeps failing despite sufficient balance.",
     "customer": "Karim Hasan",
     "priority": "High",
     "status": "In-Progress",
