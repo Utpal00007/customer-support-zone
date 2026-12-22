@@ -21,7 +21,7 @@
 
 ** How is event handling done in React?
 
-=>In React , we handle events using event handlers like onClick, onChange , onSubmit. We pass a function to these  handlers , and React calls that function when the event happens.
+=> In React , we handle events using event handlers like onClick, onChange , onSubmit. We pass a function to these  handlers , and React calls that function when the event happens.
 
 
 
