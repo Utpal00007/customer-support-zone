@@ -4,6 +4,8 @@ import CustomerTicketsCard from "../CustomerTicketsCard/CustomerTicketsCard";
 import Container from "../Container/Container";
 import { useState } from "react";
 import { toast } from "react-toastify";
+import TaskManagement from "../TaskManagement/TaskManagement";
+import ResolvedList from "../ResolvedList/ResolvedList";
 
 const IssuesManagement = ({ fetchPromise }) => {
   //  Get initial JSON  data
@@ -107,18 +109,11 @@ const IssuesManagement = ({ fetchPromise }) => {
 
             <div className="mt-4 space-y-4">
               {taskStatusTickets.map((task) => (
-                <div
+                <TaskManagement
                   key={task.id}
-                  className="rounded-lg border border-gray-200 p-4 shadow-sm"
-                >
-                  <h3>{task.title}</h3>
-                  <button
-                    onClick={() => handleCompleteTicket(task)}
-                    className="mt-4 w-full rounded-md  bg-[#02A53B] py-2 text-white"
-                  >
-                    Complete
-                  </button>
-                </div>
+                  task={task}
+                  handleCompleteTicket={handleCompleteTicket}
+                />
               ))}
             </div>
 
@@ -134,18 +129,7 @@ const IssuesManagement = ({ fetchPromise }) => {
               )}
               <div className="mt-4 space-y-3">
                 {resolvedTickets.map((ticket) => (
-                  <div
-                    key={ticket.id}
-                    className="rounded-lg border border-green-200 bg-green-50 p-4"
-                  >
-                    <h3 className="font-medium text-[#34485A]">
-                      {ticket.title}
-                    </h3>
-
-                    <p className="mt-2 text-sm text-green-700">
-                      Resolved successfully
-                    </p>
-                  </div>
+                  <ResolvedList key={ticket.id} ticket={ticket} />
                 ))}
               </div>
             </div>

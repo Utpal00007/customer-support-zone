@@ -77,7 +77,7 @@
     "description": "I cannot save changes to my profile.",
     "customer": "Sadia Islam",
     "priority": "Low",
-    "status": "Resolved",
+    "status": "Open",
     "createdAt": "2026-09-27"
   },
   {
@@ -95,7 +95,7 @@
     "description": "I am not receiving account notifications.",
     "customer": "Sumaiya Khan",
     "priority": "Low",
-    "status": "Resolved",
+    "status": "Open",
     "createdAt": "2026-09-25"
   },
   {
@@ -122,7 +122,7 @@
     "description": "Please help me cancel my subscription.",
     "customer": "Nayeem Ahmed",
     "priority": "Medium",
-    "status": "Resolved",
+    "status": "Open",
     "createdAt": "2026-09-23"
   },
   {
